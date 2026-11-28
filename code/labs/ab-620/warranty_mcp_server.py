@@ -1,7 +1,7 @@
 """
 Lab AB-620 · A minimal MCP server exposing warranty tools to a Copilot Studio agent.
 
-    pip install "mcp[cli]"
+    pip install "mcp[cli]<2"
     python warranty_mcp_server.py          # Streamable HTTP on http://localhost:8000/mcp
 
 Author: Engineer Verduga

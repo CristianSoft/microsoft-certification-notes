@@ -15,7 +15,7 @@ flowchart LR
 
 ## Steps
 
-1. **MCP server**: run [warranty_mcp_server.py](warranty_mcp_server.py) (`pip install "mcp[cli]"` then `python warranty_mcp_server.py`) and expose it with a dev tunnel (`devtunnel host -p 8000 --allow-anonymous` for the lab only).
+1. **MCP server**: run [warranty_mcp_server.py](warranty_mcp_server.py) (`pip install "mcp[cli]<2"` then `python warranty_mcp_server.py`) and expose it with a dev tunnel (`devtunnel host -p 8000 --allow-anonymous` for the lab only).
 2. In Copilot Studio: **Tools → Add a tool → Model Context Protocol** → the server URL `/mcp` → the tools are discovered.
 3. **Workflow**: `Request refund` with inputs (orderId, amount, reason) → condition amount > 200 → **request for information / approval** → output refundId or rejection.
 4. **Skill**: create *Warranty claim* from [warranty-claim.skill.md](warranty-claim.skill.md).
