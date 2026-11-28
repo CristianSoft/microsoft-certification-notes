@@ -1,0 +1,16 @@
+{
+  "title": "Microsoft AI Business Solutions Certifications",
+  "subtitle": "Study notes for the AB series: AB-100, AB-620, AB-400, AB-410, AB-210, AB-250 and AB-650, with shared technical deep dives and labs.",
+  "label": "Certification Notes · Complete Edition",
+  "repository": "github.com/CristianSoft/microsoft-certification-notes",
+  "version": "2026.11",
+  "root": "../../..",
+  "output": "pdf/microsoft-certification-notes-complete.pdf",
+  "sources": [
+    "README.md",
+    "docs",
+    "certifications",
+    "technical",
+    "code"
+  ]
+}

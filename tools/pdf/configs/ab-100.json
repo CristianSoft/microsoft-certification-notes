@@ -1,0 +1,12 @@
+{
+  "title": "AB-100 · Agentic AI Business Solutions Architect (Expert)",
+  "subtitle": "Complete study guide: exam profile, every skill in the official outline explained, cheat sheet and practice questions.",
+  "label": "Microsoft Certification · Study Guide",
+  "repository": "github.com/CristianSoft/microsoft-certification-notes",
+  "version": "2026.11",
+  "root": "../../..",
+  "output": "pdf/ab-100-study-guide.pdf",
+  "sources": [
+    "certifications/ab-100"
+  ]
+}

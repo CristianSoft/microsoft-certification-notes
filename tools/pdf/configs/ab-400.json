@@ -1,0 +1,12 @@
+{
+  "title": "AB-400 · Power Platform Developer Associate",
+  "subtitle": "Complete study guide: exam profile, every skill in the official outline explained, cheat sheet and practice questions.",
+  "label": "Microsoft Certification · Study Guide",
+  "repository": "github.com/CristianSoft/microsoft-certification-notes",
+  "version": "2026.11",
+  "root": "../../..",
+  "output": "pdf/ab-400-study-guide.pdf",
+  "sources": [
+    "certifications/ab-400"
+  ]
+}
