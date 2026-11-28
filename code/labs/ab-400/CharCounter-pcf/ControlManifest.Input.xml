@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Lab AB-400 · PCF field control: text input with a live character counter and limit warning.
+     Author: Engineer Verduga -->
+<manifest>
+  <control namespace="Ctso" constructor="CharCounter" version="1.0.2"
+           display-name-key="Character Counter" description-key="Text input with a live character counter"
+           control-type="standard">
+    <property name="value" display-name-key="Value" description-key="Bound text column"
+              of-type="SingleLine.Text" usage="bound" required="true" />
+    <property name="maxLength" display-name-key="Max length" description-key="Warning threshold"
+              of-type="Whole.None" usage="input" required="false" default-value="160" />
+    <property name="isOverLimit" display-name-key="Over limit" description-key="True when the text exceeds max length"
+              of-type="TwoOptions" usage="output" />
+    <resources>
+      <code path="index.ts" order="1" />
+      <css path="css/CharCounter.css" order="1" />
+    </resources>
+    <feature-usage>
+      <uses-feature name="Utility" required="false" />
+    </feature-usage>
+  </control>
+</manifest>
